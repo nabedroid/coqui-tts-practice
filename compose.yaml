@@ -1,0 +1,9 @@
+services:
+  tts:
+    container_name: tts
+    build:
+      context: .
+      dockerfile: ./docker/Dockerfile
+    volumes:
+      - ./data:/app/data
+    command: sleep infinity
